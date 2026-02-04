@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Marvey Cakes & More</title>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Roboto&display=swap" rel="stylesheet">
+  <style>
+    /* Global Styles */
+    * { box-sizing: border-box; margin: 0; padding: 0; font-family: 'Roboto', sans-serif; }
+    body { background-color: #fff8f0; color: #3a2f2f; line-height: 1.6; }
+    a { text-decoration: none; color: inherit; }
+    img { max-width: 100%; display: block; border-radius: 10px; }
+
+    /* Container */
+    .container { width: 90%; max-width: 1200px; margin: 0 auto; padding: 2rem 0; }
+
+    /* Header / Hero */
+    header { background-color: #fff2e6; text-align: center; padding: 5rem 2rem; }
+    header h1 { font-family: 'Playfair Display', serif; font-size: 3rem; color: #a65735; margin-bottom: 1rem; }
+    header p { font-size: 1.2rem; margin-bottom: 2rem; }
+    .btn { background-color: #d98c5b; color: white; padding: 0.8rem 2rem; border-radius: 50px; font-weight: bold; transition: 0.3s; }
+    .btn:hover { background-color: #b46d43; }
+
+    /* Sections */
+    section { padding: 4rem 0; }
+    section h2 { font-family: 'Playfair Display', serif; font-size: 2rem; text-align: center; margin-bottom: 2rem; color: #a65735; }
+    section p { text-align: center; max-width: 800px; margin: 0 auto 2rem; }
+
+    /* Menu */
+    .menu-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 2rem; }
+    .menu-card { background: #fff2e6; padding: 1.5rem; border-radius: 15px; text-align: center; }
+    .menu-card h3 { font-family: 'Playfair Display', serif; margin-bottom: 1rem; color: #a65735; }
+
+    /* Gallery */
+    .gallery-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 1.5rem; }
+
+    /* Order */
+    .order-steps { list-style: none; margin-bottom: 2rem; }
+    .order-steps li { margin-bottom: 1rem; font-weight: bold; }
+
+    /* Contact */
+    .contact-list { text-align: center; font-size: 1.1rem; margin-bottom: 1rem; }
+    .contact-list a { color: #d98c5b; font-weight: bold; }
+
+    /* Footer */
+    footer { background-color: #fff2e6; text-align: center; padding: 2rem; font-size: 0.9rem; }
+
+    @media (max-width: 768px) {
+      header h1 { font-size: 2.2rem; }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Hero Section -->
+  <header>
+    <h1>Marvey Cakes & More</h1>
+    <p>Homemade Love, Beautifully Baked. Stunning cakes & delicious treats for every celebration.</p>
+    <a href="https://wa.me/2349159861442" class="btn">Order on WhatsApp</a>
+  </header>
+
+  <!-- About Section -->
+  <section id="about">
+    <div class="container">
+      <h2>Welcome to Marvey Cakes & More</h2>
+      <p>We combine cozy, homely flavors with modern, elegant designs. Every cake and treat is crafted with care to make your special moments unforgettable.</p>
+      <img src="https://via.placeholder.com/800x400.png?text=Baker+frosting+cake" alt="Baker frosting a cake">
+    </div>
+  </section>
+
+  <!-- Menu Section -->
+  <section id="menu">
+    <div class="container">
+      <h2>What We Bake</h2>
+      <div class="menu-grid">
+        <!-- Cakes -->
+        <div class="menu-card">
+          <h3>🎂 Cakes</h3>
+          <ul>
+            <li>Wedding Cakes</li>
+            <li>Birthday Cakes</li>
+            <li>Anniversary Cakes</li>
+            <li>Custom Celebration Cakes</li>
+          </ul>
+        </div>
+        <!-- Treats -->
+        <div class="menu-card">
+          <h3>🧁 Treats & Desserts</h3>
+          <ul>
+            <li>Cupcakes</li>
+            <li>Cookies</li>
+            <li>Doughnuts</li>
+            <li>Pastries</li>
+          </ul>
+        </div>
+        <!-- Savory -->
+        <div class="menu-card">
+          <h3>🌯 Savoury Delights</h3>
+          <ul>
+            <li>Shawarma</li>
+            <li>Small Chops</li>
+            <li>Chin Chin</li>
+          </ul>
+        </div>
+      </div>
+      <p style="text-align:center; margin-top:1.5rem;">✨ And a variety of other delicious treats made to order.</p>
+    </div>
+  </section>
+
+  <!-- Gallery Section -->
+  <section id="gallery">
+    <div class="container">
+      <h2>Our Creations</h2>
+      <p>Every cake tells a story — here are some of ours.</p>
+      <div class="gallery-grid">
+        <img src="https://via.placeholder.com/400x400.png?text=Wedding+Cake" alt="Wedding Cake">
+        <img src="https://via.placeholder.com/400x400.png?text=Birthday+Cake" alt="Birthday Cake">
+        <img src="https://via.placeholder.com/400x400.png?text=Cupcakes" alt="Cupcakes">
+        <img src="https://via.placeholder.com/400x400.png?text=Small+Chops" alt="Small Chops">
+      </div>
+    </div>
+  </section>
+
+  <!-- Order Section -->
+  <section id="order">
+    <div class="container">
+      <h2>How to Place an Order</h2>
+      <ul class="order-steps">
+        <li>1. Choose your cake or treats</li>
+        <li>2. Send us your details & inspiration</li>
+        <li>3. We bake it fresh just for you</li>
+      </ul>
+      <p style="text-align:center;">
+        📲 Order directly on WhatsApp: 
+        <a href="https://wa.me/2349159861442" class="btn">+234 915 986 1442</a>
+      </p>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section id="contact">
+    <div class="container">
+      <h2>Contact Us</h2>
+      <p class="contact-list">📞 WhatsApp: <a href="https://wa.me/2349159861442">+234 915 986 1442</a></p>
+      <p class="contact-list">📧 Email: <a href="mailto:marveycakesndmore@gmail.com">marveycakesndmore@gmail.com</a></p>
+      <p class="contact-list">📱 Instagram: <a href="https://instagram.com/marveycakes" target="_blank">@marveycakes</a></p>
+      <p class="contact-list">🎵 TikTok: <a href="https://tiktok.com/@marveycakes_ndmore" target="_blank">@marveycakes_ndmore</a></p>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    © 2026 Marvey Cakes & More. Baked with love, served with joy.
+  </footer>
+
+</body>
+</html>
