@@ -1,158 +1,233 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Marvey Cakes & More</title>
-  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Roboto&display=swap" rel="stylesheet">
-  <style>
-    /* Global Styles */
-    * { box-sizing: border-box; margin: 0; padding: 0; font-family: 'Roboto', sans-serif; }
-    body { background-color: #fff8f0; color: #3a2f2f; line-height: 1.6; }
-    a { text-decoration: none; color: inherit; }
-    img { max-width: 100%; display: block; border-radius: 10px; }
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Marvey Cakes & More</title>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;700&family=Roboto:wght@400;500&display=swap" rel="stylesheet">
+    <style>
+        /* Reset & Base Styles */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body {
+            font-family: 'Roboto', sans-serif;
+            color: #333;
+            line-height: 1.6;
+            background-color: #fff8f0;
+        }
+        a {
+            text-decoration: none;
+            color: inherit;
+        }
+        img {
+            max-width: 100%;
+            display: block;
+        }
 
-    /* Container */
-    .container { width: 90%; max-width: 1200px; margin: 0 auto; padding: 2rem 0; }
+        /* Header / Hero */
+        header {
+            background: url('hero-placeholder.jpg') center/cover no-repeat;
+            height: 100vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            color: #fff;
+            padding: 0 20px;
+        }
+        header h1 {
+            font-family: 'Playfair Display', serif;
+            font-size: 3rem;
+            margin-bottom: 10px;
+        }
+        header p {
+            font-size: 1.2rem;
+            margin-bottom: 20px;
+        }
+        .btn-whatsapp {
+            background-color: #25D366;
+            color: #fff;
+            padding: 12px 25px;
+            border-radius: 5px;
+            font-weight: 500;
+            transition: 0.3s;
+        }
+        .btn-whatsapp:hover {
+            background-color: #1ebe5d;
+        }
 
-    /* Header / Hero */
-    header { background-color: #fff2e6; text-align: center; padding: 5rem 2rem; }
-    header h1 { font-family: 'Playfair Display', serif; font-size: 3rem; color: #a65735; margin-bottom: 1rem; }
-    header p { font-size: 1.2rem; margin-bottom: 2rem; }
-    .btn { background-color: #d98c5b; color: white; padding: 0.8rem 2rem; border-radius: 50px; font-weight: bold; transition: 0.3s; }
-    .btn:hover { background-color: #b46d43; }
+        /* Section Styles */
+        section {
+            padding: 60px 20px;
+            max-width: 1200px;
+            margin: auto;
+        }
+        h2 {
+            font-family: 'Playfair Display', serif;
+            font-size: 2rem;
+            text-align: center;
+            margin-bottom: 40px;
+            color: #a65c3c;
+        }
 
-    /* Sections */
-    section { padding: 4rem 0; }
-    section h2 { font-family: 'Playfair Display', serif; font-size: 2rem; text-align: center; margin-bottom: 2rem; color: #a65735; }
-    section p { text-align: center; max-width: 800px; margin: 0 auto 2rem; }
+        /* Menu Section */
+        .menu-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 30px;
+        }
+        .menu-item {
+            background-color: #fff3eb;
+            border-radius: 10px;
+            padding: 20px;
+            text-align: center;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+            transition: transform 0.3s;
+        }
+        .menu-item:hover {
+            transform: translateY(-5px);
+        }
+        .menu-item h3 {
+            margin-bottom: 10px;
+            color: #d97b5f;
+        }
+        .menu-item ul {
+            list-style-type: none;
+        }
 
-    /* Menu */
-    .menu-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 2rem; }
-    .menu-card { background: #fff2e6; padding: 1.5rem; border-radius: 15px; text-align: center; }
-    .menu-card h3 { font-family: 'Playfair Display', serif; margin-bottom: 1rem; color: #a65735; }
+        /* Gallery Section */
+        .gallery {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+        }
 
-    /* Gallery */
-    .gallery-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 1.5rem; }
+        /* Order Section */
+        .order-step {
+            margin-bottom: 15px;
+        }
+        .order-section {
+            text-align: center;
+        }
 
-    /* Order */
-    .order-steps { list-style: none; margin-bottom: 2rem; }
-    .order-steps li { margin-bottom: 1rem; font-weight: bold; }
+        /* Contact Section */
+        .contact-list {
+            list-style: none;
+            text-align: center;
+        }
+        .contact-list li {
+            margin: 10px 0;
+            font-size: 1.1rem;
+        }
 
-    /* Contact */
-    .contact-list { text-align: center; font-size: 1.1rem; margin-bottom: 1rem; }
-    .contact-list a { color: #d98c5b; font-weight: bold; }
+        /* Footer */
+        footer {
+            background-color: #a65c3c;
+            color: #fff;
+            text-align: center;
+            padding: 20px;
+        }
 
-    /* Footer */
-    footer { background-color: #fff2e6; text-align: center; padding: 2rem; font-size: 0.9rem; }
-
-    @media (max-width: 768px) {
-      header h1 { font-size: 2.2rem; }
-    }
-  </style>
+        /* Responsive */
+        @media (max-width:768px) {
+            header h1 {
+                font-size: 2.2rem;
+            }
+            header p {
+                font-size: 1rem;
+            }
+        }
+    </style>
 </head>
 <body>
 
-  <!-- Hero Section -->
-  <header>
-    <h1>Marvey Cakes & More</h1>
-    <p>Homemade Love, Beautifully Baked. Stunning cakes & delicious treats for every celebration.</p>
-    <a href="https://wa.me/2349159861442" class="btn">Order on WhatsApp</a>
-  </header>
+    <!-- Hero Section -->
+    <header>
+        <h1>Marvey Cakes & More</h1>
+        <p>Homemade Love, Beautifully Baked</p>
+        <a href="https://wa.me/2349159861442" class="btn-whatsapp" target="_blank">Order on WhatsApp</a>
+    </header>
 
-  <!-- About Section -->
-  <section id="about">
-    <div class="container">
-      <h2>Welcome to Marvey Cakes & More</h2>
-      <p>We combine cozy, homely flavors with modern, elegant designs. Every cake and treat is crafted with care to make your special moments unforgettable.</p>
-      <img src="https://via.placeholder.com/800x400.png?text=Baker+frosting+cake" alt="Baker frosting a cake">
-    </div>
-  </section>
+    <!-- About Section -->
+    <section id="about">
+        <h2>Welcome to Marvey Cakes & More</h2>
+        <p>We combine cozy, homely flavors with modern, elegant designs. Every cake and treat is crafted with care to make your special moments unforgettable.</p>
+    </section>
 
-  <!-- Menu Section -->
-  <section id="menu">
-    <div class="container">
-      <h2>What We Bake</h2>
-      <div class="menu-grid">
-        <!-- Cakes -->
-        <div class="menu-card">
-          <h3>🎂 Cakes</h3>
-          <ul>
-            <li>Wedding Cakes</li>
-            <li>Birthday Cakes</li>
-            <li>Anniversary Cakes</li>
-            <li>Custom Celebration Cakes</li>
-          </ul>
+    <!-- Menu Section -->
+    <section id="menu">
+        <h2>What We Bake</h2>
+        <div class="menu-grid">
+            <div class="menu-item">
+                <h3>🎂 Cakes</h3>
+                <ul>
+                    <li>Wedding Cakes</li>
+                    <li>Birthday Cakes</li>
+                    <li>Anniversary Cakes</li>
+                    <li>Custom Celebration Cakes</li>
+                </ul>
+            </div>
+            <div class="menu-item">
+                <h3>🧁 Treats & Desserts</h3>
+                <ul>
+                    <li>Cupcakes</li>
+                    <li>Cookies</li>
+                    <li>Doughnuts</li>
+                    <li>Pastries</li>
+                </ul>
+            </div>
+            <div class="menu-item">
+                <h3>🌯 Savoury Delights</h3>
+                <ul>
+                    <li>Shawarma</li>
+                    <li>Small Chops</li>
+                    <li>Chin Chin</li>
+                </ul>
+            </div>
         </div>
-        <!-- Treats -->
-        <div class="menu-card">
-          <h3>🧁 Treats & Desserts</h3>
-          <ul>
-            <li>Cupcakes</li>
-            <li>Cookies</li>
-            <li>Doughnuts</li>
-            <li>Pastries</li>
-          </ul>
+        <p style="text-align:center; margin-top:20px;">✨ And a variety of other delicious treats made to order.</p>
+    </section>
+
+    <!-- Gallery Section -->
+    <section id="gallery">
+        <h2>Our Creations</h2>
+        <div class="gallery">
+            <img src="cake1.jpg" alt="Wedding Cake">
+            <img src="cake2.jpg" alt="Birthday Cake">
+            <img src="cupcakes.jpg" alt="Cupcakes">
+            <img src="smallchops.jpg" alt="Small Chops">
         </div>
-        <!-- Savory -->
-        <div class="menu-card">
-          <h3>🌯 Savoury Delights</h3>
-          <ul>
-            <li>Shawarma</li>
-            <li>Small Chops</li>
-            <li>Chin Chin</li>
-          </ul>
-        </div>
-      </div>
-      <p style="text-align:center; margin-top:1.5rem;">✨ And a variety of other delicious treats made to order.</p>
-    </div>
-  </section>
+    </section>
 
-  <!-- Gallery Section -->
-  <section id="gallery">
-    <div class="container">
-      <h2>Our Creations</h2>
-      <p>Every cake tells a story — here are some of ours.</p>
-      <div class="gallery-grid">
-        <img src="https://via.placeholder.com/400x400.png?text=Wedding+Cake" alt="Wedding Cake">
-        <img src="https://via.placeholder.com/400x400.png?text=Birthday+Cake" alt="Birthday Cake">
-        <img src="https://via.placeholder.com/400x400.png?text=Cupcakes" alt="Cupcakes">
-        <img src="https://via.placeholder.com/400x400.png?text=Small+Chops" alt="Small Chops">
-      </div>
-    </div>
-  </section>
+    <!-- Order Section -->
+    <section id="order" class="order-section">
+        <h2>How to Place an Order</h2>
+        <div class="order-step">1. Choose your cake or treats</div>
+        <div class="order-step">2. Send us your details & inspiration</div>
+        <div class="order-step">3. We bake it fresh just for you</div>
+        <p style="margin-top:20px;">📲 Order directly on WhatsApp</p>
+        <a href="https://wa.me/2349159861442" class="btn-whatsapp" target="_blank">Order on WhatsApp</a>
+    </section>
 
-  <!-- Order Section -->
-  <section id="order">
-    <div class="container">
-      <h2>How to Place an Order</h2>
-      <ul class="order-steps">
-        <li>1. Choose your cake or treats</li>
-        <li>2. Send us your details & inspiration</li>
-        <li>3. We bake it fresh just for you</li>
-      </ul>
-      <p style="text-align:center;">
-        📲 Order directly on WhatsApp: 
-        <a href="https://wa.me/2349159861442" class="btn">+234 915 986 1442</a>
-      </p>
-    </div>
-  </section>
+    <!-- Contact Section -->
+    <section id="contact">
+        <h2>Contact Us</h2>
+        <ul class="contact-list">
+            <li>📞 WhatsApp: <a href="https://wa.me/2349159861442" target="_blank">+234 915 986 1442</a></li>
+            <li>📧 Email: <a href="mailto:marveycakesndmore@gmail.com">marveycakesndmore@gmail.com</a></li>
+            <li>📱 Instagram: <a href="https://instagram.com/marveycakes" target="_blank">@marveycakes</a></li>
+            <li>🎵 TikTok: <a href="https://tiktok.com/@marveycakes_ndmore" target="_blank">@marveycakes_ndmore</a></li>
+        </ul>
+    </section>
 
-  <!-- Contact Section -->
-  <section id="contact">
-    <div class="container">
-      <h2>Contact Us</h2>
-      <p class="contact-list">📞 WhatsApp: <a href="https://wa.me/2349159861442">+234 915 986 1442</a></p>
-      <p class="contact-list">📧 Email: <a href="mailto:marveycakesndmore@gmail.com">marveycakesndmore@gmail.com</a></p>
-      <p class="contact-list">📱 Instagram: <a href="https://instagram.com/marveycakes" target="_blank">@marveycakes</a></p>
-      <p class="contact-list">🎵 TikTok: <a href="https://tiktok.com/@marveycakes_ndmore" target="_blank">@marveycakes_ndmore</a></p>
-    </div>
-  </section>
-
-  <!-- Footer -->
-  <footer>
-    © 2026 Marvey Cakes & More. Baked with love, served with joy.
-  </footer>
+    <!-- Footer -->
+    <footer>
+        © 2026 Marvey Cakes & More | Baked with love, served with joy.
+    </footer>
 
 </body>
 </html>
