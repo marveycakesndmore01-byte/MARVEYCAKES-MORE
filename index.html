@@ -4,33 +4,17 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Marvey Cakes & More</title>
-    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;700&family=Roboto:wght@400;500&display=swap" rel="stylesheet">
     <style>
-        /* Reset & Base Styles */
-        * {
-            margin: 0;
-            padding: 0;
-            box-sizing: border-box;
-        }
-        body {
-            font-family: 'Roboto', sans-serif;
-            color: #333;
-            line-height: 1.6;
-            background-color: #fff8f0;
-        }
-        a {
-            text-decoration: none;
-            color: inherit;
-        }
-        img {
-            max-width: 100%;
-            display: block;
-        }
+        /* --- Reset & Base --- */
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body { font-family: 'Roboto', sans-serif; color: #333; line-height: 1.6; background-color: #fff8f0; }
+        a { text-decoration: none; color: inherit; }
+        img { max-width: 100%; display: block; border-radius: 8px; }
 
-        /* Header / Hero */
+        /* --- Header / Hero --- */
         header {
-            background: url('hero-placeholder.jpg') center/cover no-repeat;
-            height: 100vh;
+            background: url('images/hero.jpg') center/cover no-repeat;
+            height: 90vh;
             display: flex;
             flex-direction: column;
             justify-content: center;
@@ -56,16 +40,10 @@
             font-weight: 500;
             transition: 0.3s;
         }
-        .btn-whatsapp:hover {
-            background-color: #1ebe5d;
-        }
+        .btn-whatsapp:hover { background-color: #1ebe5d; }
 
-        /* Section Styles */
-        section {
-            padding: 60px 20px;
-            max-width: 1200px;
-            margin: auto;
-        }
+        /* --- Sections --- */
+        section { padding: 60px 20px; max-width: 1200px; margin: auto; }
         h2 {
             font-family: 'Playfair Display', serif;
             font-size: 2rem;
@@ -74,7 +52,7 @@
             color: #a65c3c;
         }
 
-        /* Menu Section */
+        /* --- Menu --- */
         .menu-grid {
             display: grid;
             grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
@@ -88,58 +66,32 @@
             box-shadow: 0 4px 8px rgba(0,0,0,0.1);
             transition: transform 0.3s;
         }
-        .menu-item:hover {
-            transform: translateY(-5px);
-        }
-        .menu-item h3 {
-            margin-bottom: 10px;
-            color: #d97b5f;
-        }
-        .menu-item ul {
-            list-style-type: none;
-        }
+        .menu-item:hover { transform: translateY(-5px); }
+        .menu-item h3 { margin-bottom: 10px; color: #d97b5f; }
+        .menu-item ul { list-style-type: none; }
 
-        /* Gallery Section */
+        /* --- Gallery --- */
         .gallery {
             display: grid;
             grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
             gap: 20px;
         }
 
-        /* Order Section */
-        .order-step {
-            margin-bottom: 15px;
-        }
-        .order-section {
-            text-align: center;
-        }
+        /* --- Order --- */
+        .order-step { margin-bottom: 15px; }
+        .order-section { text-align: center; }
 
-        /* Contact Section */
-        .contact-list {
-            list-style: none;
-            text-align: center;
-        }
-        .contact-list li {
-            margin: 10px 0;
-            font-size: 1.1rem;
-        }
+        /* --- Contact --- */
+        .contact-list { list-style: none; text-align: center; }
+        .contact-list li { margin: 10px 0; font-size: 1.1rem; }
 
-        /* Footer */
-        footer {
-            background-color: #a65c3c;
-            color: #fff;
-            text-align: center;
-            padding: 20px;
-        }
+        /* --- Footer --- */
+        footer { background-color: #a65c3c; color: #fff; text-align: center; padding: 20px; }
 
-        /* Responsive */
+        /* --- Responsive --- */
         @media (max-width:768px) {
-            header h1 {
-                font-size: 2.2rem;
-            }
-            header p {
-                font-size: 1rem;
-            }
+            header h1 { font-size: 2.2rem; }
+            header p { font-size: 1rem; }
         }
     </style>
 </head>
@@ -196,10 +148,10 @@
     <section id="gallery">
         <h2>Our Creations</h2>
         <div class="gallery">
-            <img src="cake1.jpg" alt="Wedding Cake">
-            <img src="cake2.jpg" alt="Birthday Cake">
-            <img src="cupcakes.jpg" alt="Cupcakes">
-            <img src="smallchops.jpg" alt="Small Chops">
+            <img src="images/cake1.jpg" alt="Wedding Cake">
+            <img src="images/cake2.jpg" alt="Birthday Cake">
+            <img src="images/cupcakes.jpg" alt="Cupcakes">
+            <img src="images/smallchops.jpg" alt="Small Chops">
         </div>
     </section>
 
